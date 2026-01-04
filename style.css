@@ -1,0 +1,487 @@
+/* Reset e configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 4px solid #0077b5;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #4fc3f7;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+header p {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #0077b5;
+    color: #fff;
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid #0077b5;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #4fc3f7;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 119, 181, 0.2);
+}
+
+/* Navegação */
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 20px 0;
+}
+
+.navbar li {
+    margin: 0 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    padding: 8px 15px;
+    transition: all 0.3s;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.navbar a:hover {
+    color: #0077b5;
+    background: rgba(0, 119, 181, 0.05);
+}
+
+/* Seções */
+.section {
+    padding: 90px 0;
+    background: #fff;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+}
+
+h3 {
+    font-size: 2.4rem;
+    margin-bottom: 50px;
+    color: #2c2c2c;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: #0077b5;
+    border-radius: 2px;
+}
+
+/* Sobre Mim */
+#about p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+#about p:last-child {
+    margin-bottom: 0;
+}
+
+/* Experiência */
+.job {
+    margin-bottom: 45px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 25px;
+}
+
+.job:last-child {
+    border-bottom: none;
+}
+
+.job::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #0077b5;
+    font-size: 1.5rem;
+}
+
+.job h4 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.job-title {
+    color: #0077b5;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.job-period {
+    color: #777;
+    font-style: italic;
+    margin-bottom: 18px;
+    font-size: 0.95rem;
+}
+
+.job p:last-of-type {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Habilidades */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.skill {
+    background: #f0f7ff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 1rem;
+    color: #333;
+    transition: all 0.3s;
+    border: 1px solid #d1e7ff;
+    font-weight: 500;
+}
+
+.skill:hover {
+    background: #0077b5;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 119, 181, 0.2);
+    border-color: #0077b5;
+}
+
+/* Formação */
+.education-item {
+    margin-bottom: 40px;
+    padding: 25px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border-left: 4px solid #0077b5;
+    transition: all 0.3s;
+}
+
+.education-item:hover {
+    background: #f0f7ff;
+    transform: translateX(5px);
+}
+
+.education-item h4 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.institution {
+    color: #0077b5;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.education-period {
+    color: #777;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.education-desc {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #ddd;
+}
+
+/* Idiomas */
+#languages {
+    text-align: center;
+}
+
+#languages p {
+    font-size: 1.3rem;
+    display: inline-block;
+    padding: 15px 30px;
+    background: #f0f7ff;
+    border-radius: 10px;
+    border: 1px solid #d1e7ff;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+    color: #fff;
+    padding: 70px 0 40px;
+    text-align: center;
+    border-top: 4px solid #0077b5;
+}
+
+footer h3 {
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+footer h3::after {
+    background: #4fc3f7;
+}
+
+.contact-info {
+    margin-bottom: 40px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    font-size: 1.2rem;
+    color: #e0e0e0;
+}
+
+.contact-info i {
+    margin-right: 12px;
+    color: #4fc3f7;
+    width: 20px;
+}
+
+.social-links {
+    margin: 40px 0;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #fff;
+    font-size: 1.8rem;
+    margin: 0 20px;
+    transition: all 0.3s;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.social-links a:hover {
+    color: #0077b5;
+    background: white;
+    transform: translateY(-5px);
+}
+
+.copyright {
+    margin-top: 40px;
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.btn-download {
+    display: inline-block;
+    background: #4fc3f7;
+    color: #1a1a1a;
+    padding: 14px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: all 0.3s;
+    font-weight: 600;
+    border: 2px solid #4fc3f7;
+}
+
+.btn-download:hover {
+    background: transparent;
+    color: #4fc3f7;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(79, 195, 247, 0.2);
+}
+
+.btn-download i {
+    margin-right: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 2.8rem;
+    }
+    
+    h2 {
+        font-size: 1.6rem;
+    }
+    
+    h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 70px 0;
+    }
+    
+    h1 {
+        font-size: 2.3rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+    }
+    
+    header p {
+        font-size: 1.1rem;
+        padding: 0 15px;
+    }
+    
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 0;
+    }
+    
+    .navbar li {
+        margin: 8px 0;
+    }
+    
+    .skills-list {
+        justify-content: flex-start;
+    }
+    
+    .skill {
+        padding: 10px 18px;
+        font-size: 0.9rem;
+    }
+    
+    .section {
+        padding: 60px 0;
+        margin: 15px;
+    }
+    
+    .social-links a {
+        margin: 0 12px;
+        font-size: 1.5rem;
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h3 {
+        font-size: 1.8rem;
+    }
+    
+    .btn, .btn-download {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    
+    .job, .education-item {
+        padding-left: 20px;
+    }
+    
+    .container {
+        width: 95%;
+        padding: 0 15px;
+    }
+}
+
+/* Animações de entrada */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Estilo para link ativo no menu */
+.navbar a.active {
+    color: #0077b5;
+    background: rgba(0, 119, 181, 0.1);
+    border-bottom: 3px solid #0077b5;
+}
